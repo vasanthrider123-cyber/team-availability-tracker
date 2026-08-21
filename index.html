@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Availability Tracker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .member {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .member-info h3 {
+      margin: 0 0 8px 0;
+    }
+    .status {
+      padding: 6px 14px;
+      border-radius: 20px;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .Available { background: #28a745; }
+    .Busy { background: #dc3545; }
+    .Away { background: #ffc107; color: #333; }
+    
+    .buttons button {
+      margin: 0 4px;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .buttons button:hover { opacity: 0.8; }
+    .btn-available { background: #28a745; color: white; }
+    .btn-busy { background: #dc3545; color: white; }
+    .btn-away { background: #ffc107; color: #333; }
+    
+    .note { text-align: center; color: #666; font-size: 12px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Team Availability Tracker</h1>
+    <div id="members"></div>
+    <p class="note">Auto-refreshes every 5 seconds</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
